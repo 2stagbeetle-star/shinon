@@ -2,7 +2,7 @@
    The page is fetched from the network first (so a new version arrives at once) and falls back to the kept copy offline.
    Pictures, voices and films are kept the first time they load; a voice or a film asked for in pieces (Range) is
    fetched whole once, kept, and the piece is cut from the kept copy. */
-const PAGE = 'shinon-page-v5.12.10';
+const PAGE = 'shinon-page-v5.12.11';
 const ASSETS = 'shinon-assets-1';   /* bump when a picture, a voice or a film changes under the same name */
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'favicon-32.png'];
 
